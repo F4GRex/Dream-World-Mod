@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="MIT"
+
+[[dependencies.dreamworld]]
+modId="forge"
+mandatory=true
+versionRange="${forge_version_range}"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.dreamworld]]
+modId="minecraft"
+mandatory=true
+versionRange="${minecraft_version_range}"
+ordering="NONE"
+side="BOTH"
+
+[[mods]]
+modId="dreamworld"
+version="${mod_version}"
+displayName="DreamWorld"
+description='''
+        Sleep during the day and enter the Dream World dimension!
+    '''
